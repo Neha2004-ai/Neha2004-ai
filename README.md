@@ -135,7 +135,6 @@ Status: Coding...
 
 ---
 
-# 🚀 Tech Stack
 
 ## 🛠️ Tech Stack
 
@@ -169,25 +168,6 @@ Status: Coding...
 ![Operating Systems](https://img.shields.io/badge/Operating%20Systems-4CAF50?style=for-the-badge)
 ![OOP](https://img.shields.io/badge/OOP-8E44AD?style=for-the-badge)
 
-### 💻 IDE
-![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
-
-![Profile Views](https://komarev.com/ghpvc/?username=Neha2004-ai&style=for-the-badge&color=blue)
-
-![Open Source](https://img.shields.io/badge/Open%20Source-Lover-success?style=for-the-badge)
-
-![Contributions Welcome](https://img.shields.io/badge/Contributions-Welcome-brightgreen?style=for-the-badge)
-
-![Made with Love](https://img.shields.io/badge/Made%20With-❤-red?style=for-the-badge)
-
-
-
-
-![Neha's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Neha2004-ai&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Neha2004-ai&layout=compact&theme=tokyonight)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=Neha2004-ai&theme=tokyonight)
 
 ### ⚙️ Tools & Technologies
 
