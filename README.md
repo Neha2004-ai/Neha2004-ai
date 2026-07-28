@@ -149,7 +149,7 @@ Status: Coding...
 
 <img src="https://skillicons.dev/icons?i=css"/>
 
-<img src="https://skillicons.dev/icons?i=c"/>
+<img src="https://skillicons.dev/icons?i=python"/>
 
 <img src="https://skillicons.dev/icons?i=mysql"/>
 
@@ -273,7 +273,7 @@ Status: Coding...
 | ☕ Java | ██████████░░ 80% |
 | 📚 DSA | ███████░░░░ 65% |
 | 🌐 Frontend | ██████████░ 90% |
-| 🍃 Spring Boot | ███░░░░░░░ 30% |
+| 🍃 python| ███░░░░░░░ 30% |
 | SQL | ████████░░ 75% |
 | Git/GitHub | █████████░ 85% |
 
@@ -489,7 +489,7 @@ HTML • CSS • JavaScript
 | 🌟 Learning | 🚀 Goal |
 |-------------|----------|
 | ☕ Advanced Java | Backend Development |
-| 🍃 Spring Boot | REST APIs |
+| 🍃 python | REST APIs |
 | 🗄 SQL | Database Design |
 | 📚 DSA | Problem Solving |
 | ☁ GitHub | Open Source |
@@ -535,7 +535,7 @@ Elevate Labs
 
 2025  █████████░ Java + DSA
 
-2026  ██████████ Spring Boot + Placements 🚀
+2026  ██████████  Placements 🚀
 ```
 
 ---
