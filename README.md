@@ -137,25 +137,57 @@ Status: Coding...
 
 # 🚀 Tech Stack
 
+## 🛠️ Tech Stack
+
 ### 👨‍💻 Languages
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-<p>
+### 🌐 Frontend Development
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 
-<img src="https://skillicons.dev/icons?i=java"/>
+### 🗄️ Database
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-<img src="https://skillicons.dev/icons?i=js"/>
+### ⚙️ Tools & Technologies
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white)
 
-<img src="https://skillicons.dev/icons?i=html"/>
+### 📚 Currently Learning
+![Data Structures](https://img.shields.io/badge/Data%20Structures-0A66C2?style=for-the-badge)
+![Algorithms](https://img.shields.io/badge/Algorithms-FF6F00?style=for-the-badge)
+![DBMS](https://img.shields.io/badge/DBMS-00618A?style=for-the-badge)
+![Operating Systems](https://img.shields.io/badge/Operating%20Systems-4CAF50?style=for-the-badge)
+![OOP](https://img.shields.io/badge/OOP-8E44AD?style=for-the-badge)
 
-<img src="https://skillicons.dev/icons?i=css"/>
+### 💻 IDE
+![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
 
-<img src="https://skillicons.dev/icons?i=python"/>
+![Profile Views](https://komarev.com/ghpvc/?username=Neha2004-ai&style=for-the-badge&color=blue)
 
-<img src="https://skillicons.dev/icons?i=mysql"/>
+![Open Source](https://img.shields.io/badge/Open%20Source-Lover-success?style=for-the-badge)
 
-</p>
+![Contributions Welcome](https://img.shields.io/badge/Contributions-Welcome-brightgreen?style=for-the-badge)
 
----
+![Made with Love](https://img.shields.io/badge/Made%20With-❤-red?style=for-the-badge)
+
+
+
+
+![Neha's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Neha2004-ai&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Neha2004-ai&layout=compact&theme=tokyonight)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=Neha2004-ai&theme=tokyonight)
 
 ### ⚙️ Tools & Technologies
 
