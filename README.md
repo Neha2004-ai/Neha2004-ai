@@ -196,53 +196,6 @@ Status: Coding...
 <img src="https://capsule-render.vercel.app/api?type=rect&color=58A6FF&height=2"/>
 
 
-
-<!-- ========================================= -->
-<!--           GITHUB ANALYTICS               -->
-<!-- ========================================= -->
-
-<h1 align="center">📊 GitHub Analytics</h1>
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Neha2004-ai&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true"/>
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Neha2004-ai&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</div>
-
----
-
-<h1 align="center">🔥 GitHub Streak</h1>
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=Neha2004-ai&theme=tokyonight&hide_border=true"/>
-
-</div>
-
----
-
-<h1 align="center">📈 Contribution Graph</h1>
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Neha2004-ai&theme=tokyo-night&hide_border=true"/>
-
-</div>
-
----
-
-<h1 align="center">🏆 GitHub Achievements</h1>
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=Neha2004-ai&theme=tokyonight&no-frame=true&column=4&margin-w=15&margin-h=15"/>
-
-</div>
-
----
-
 <h1 align="center">💻 LeetCode</h1>
 
 <div align="center">
