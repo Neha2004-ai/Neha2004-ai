@@ -68,7 +68,7 @@ public class NehaYadav {
 
     String focus = "Java • DSA • Full Stack Development";
 
-    String learning = "Spring Boot • System Design";
+    String learning = "Spring Boot • Apptirude";
 
     String hobbies = "Coding • Music • Drawing";
 
