@@ -130,7 +130,7 @@ Code 💻
 Debug 🐛
 Repeat 🔁
 
-Status: Coding...
+Status: Coding..
 ```
 
 ---
