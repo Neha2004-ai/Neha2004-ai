@@ -62,7 +62,7 @@ public class NehaYadav {
 
     String university = "Sister Nivedita University";
 
-    String location = "India 🇮🇳";
+    String location = "India";
 
     String code = "Java | JavaScript | HTML | CSS | SQL";
 
