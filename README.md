@@ -58,11 +58,11 @@ Hi, I'm Neha Yadav
 ```java
 public class NehaYadav {
 
-    String role = "Software Engineering Student 👩‍💻";
+    String role = "Software Engineering Student";
 
     String university = "Sister Nivedita University";
 
-    String location = "India";
+    String location = "India,kolkata";
 
     String code = "Java | JavaScript | HTML | CSS | SQL";
 
